@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Ne3ma Theme Colors -->
+    <color name="primary">#4CAF50</color>
+    <color name="primary_dark">#388E3C</color>
+    <color name="primary_light">#C8E6C9</color>
+    <color name="accent">#FF9800</color>
+
+    <!-- Role Colors -->
+    <color name="donor_color">#4CAF50</color>
+    <color name="driver_color">#2196F3</color>
+    <color name="beneficiary_color">#FF9800</color>
+
+    <!-- Status Colors -->
+    <color name="status_pending">#FF9800</color>
+    <color name="status_accepted">#2196F3</color>
+    <color name="status_delivered">#4CAF50</color>
+
+    <!-- ZXing Scanner Colors -->
+    <color name="zxing_viewfinder_mask">#60000000</color>
+    <color name="zxing_result_view">#B0000000</color>
+    <color name="zxing_viewfinder_laser">#FF4CAF50</color>
+    <color name="zxing_possible_result_points">#C0FFFF00</color>
+</resources>
